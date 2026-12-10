@@ -54,7 +54,7 @@ Use a judge or a best-of-3 only when the user asks for it. Do not offer them. A 
 The limits belong to the task: a new worker does not reset them. Write in the next spec which repairs the task still has.
 
 1. **Failed check:** one repair, by the agent that ran the check. If the check still fails, stop and report the cause. Open no PR, and keep an open PR as a draft, until the user decides.
-2. **Confirmed findings:** one repair round, by a NEW worker at `high` with each finding and its evidence in its spec (the escalation). After it, if a confirmed finding is open, stop: the PR stays a draft. Report what is open as a gap.
+2. **Confirmed findings:** one repair round, by a NEW worker at `high` with each finding and its evidence in its spec (the escalation). Count the rounds: round 1 is the first answer (the draft PR and its two reviews); round 2 is the repair by the new worker and the reviews of that fix (step 6 of "Checks and draft PR before the review"). After round 2, if a confirmed finding is open, stop: the PR stays a draft, and take the case to the user with what is open, as a gap. Never start a round 3.
 
 ### Checks and draft PR before the review
 
